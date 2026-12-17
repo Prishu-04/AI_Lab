@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ef9cdc28c33e549d",
+        "id": "6c719a2148e95eaa",
         "type": "tabs",
         "children": [
           {
-            "id": "f2c7528260568349",
+            "id": "d2a2f49d005811e6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Lab2/Lab 2.md",
+                "file": "Lab3/Lab 3 Assignment.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Lab 2"
+              "title": "Lab 3 Assignment"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "e90d02dac17197ff",
@@ -188,9 +189,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "f2c7528260568349",
+  "active": "d2a2f49d005811e6",
   "lastOpenFiles": [
-    "Lab2/Lab 2.md",
+    "Lab3/Lab 3 Assignment.md",
+    "Lab2/Lab 2 Assignment.md",
     "Lab1/Lab1 Assignment.md",
     "file:C:/Users/KIIT/Downloads/GATE_DA_Topicwise_PYQ_2024-2026_Solutions.pdf",
     "Lab1/Lab 1 - Basics of python.pdf"
